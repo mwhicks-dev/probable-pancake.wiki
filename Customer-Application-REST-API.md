@@ -222,3 +222,17 @@ Request URL: `/1/order/filter`
 ```json
 [1, 3, 5, 6, 8]
 ```
+
+### Increment Order Status
+
+Updates order to read next value available in order statuses, if such a status exists. If not, a 400-error will be returned.
+
+Request Method: `PUT`
+
+Request URL: `/1/order/{id}/increment`
+
+#### Parameters
+
+|Name|Required|Description|Default Value|Example|
+|---|---|---|---|---|
+|`id`|Yes|ID of order to increment||`1`|
